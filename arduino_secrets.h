@@ -1,0 +1,5 @@
+#define USERNAME "your_username"
+#define DEVICE_ID "your_device_id"
+#define DEVICE_CREDENTIAL "your_device_credential"
+#define SSID "your_wifi_name"
+#define SSID_PASSWORD "your_wifi_password"
